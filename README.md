@@ -1,1 +1,1 @@
-# makefun-one-more-dependency-20261217 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-FF00AA)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-8d7a1c2b) Owner wallet: FGDW5U2jwix1j3ZJ6vL8hnRvxXJvDfS29i3ydLxJeNZK
+# makefun-one-more-dependency-20261217 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-FF00AA)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7) Owner wallet: FGDW5U2jwix1j3ZJ6vL8hnRvxXJvDfS29i3ydLxJeNZK
